@@ -1,6 +1,6 @@
 ## Hola, soy José Andrés Daza Gallego 👋
 
-Estudiante de último año de Ingeniería Informática en el Politécnico Colombiano Jaime Isaza Cadavid (Rionegro, Colombia). Construyo y opero sistemas en producción: backend con Python y Django, apps con Flutter y despliegue con Docker, Nginx y Cloudflare.
+Estudiante de último año de Ingeniería Informática en el Politécnico Colombiano Jaime Isaza Cadavid, en Antioquia, Colombia. Construyo y opero sistemas en producción: backend con Python y Django, apps con Flutter y despliegue con Docker, Nginx y Cloudflare.
 
 *Final-year Computer Engineering student in Colombia. I build and run production systems: Python/Django backends, Flutter apps, Docker deployments.*
 
